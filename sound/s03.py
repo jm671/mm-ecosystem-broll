@@ -1,0 +1,16 @@
+"""S03 Paul ads. Cues follow T in src/Scene3.tsx."""
+from sfx import *
+m = Mix(264, seed=13)
+place_pans(m, [(0, 16), (246, 262)])
+land(m, 14, 0.0)
+m.add(typed(m, 18), 26, -37)
+place_word(m, '10+ years', 46, 12, 1.2)
+m.add(typed(m, 6), 66, -38, pan=-0.3)
+m.add(typed(m, 14), 96, -37, pan=0.3)
+m.add(curve_whoosh(m, 14, 10), 141, -25)
+for s in [160, 164, 168]: land(m, s, m.u(-0.4, 0.4), -30)
+m.add(pencil(m, 8), 196, -31)
+m.add(pencil(m, 14), 206, -26)
+m.add(typed(m, 20), 196, -37)
+place_focus(m, [130])
+m.write('sound/S03_sound.wav'); print('ok')

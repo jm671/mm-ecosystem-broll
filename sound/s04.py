@@ -1,0 +1,16 @@
+"""S04 Nathan design. Cues follow T in src/Scene4.tsx."""
+from sfx import *
+m = Mix(206, seed=14)
+place_pans(m, [(0, 16), (188, 204)])
+land(m, 14, 0.0)
+m.add(typed(m, 16), 24, -37)
+place_word(m, 'Design + AI', 34, 12, 1.0)
+m.add(curve_whoosh(m, 14, 10), 60, -24)
+land(m, 72, -0.4, -29)
+m.add(clip('Paper_Falling_Off_Desk_1', 0.58, 0.55), 76, -30, pan=0.3)
+m.add(pencil(m, 10), 94, -31)
+m.add(swish(m, 24), 100, -27)
+land(m, 124, 0.3, -27)
+m.add(typed(m, 20), 140, -37)
+place_focus(m, [160])
+m.write('sound/S04_sound.wav'); print('ok')

@@ -1,0 +1,13 @@
+node_modules/
+out/
+stills/
+*.mp4
+*.wav
+__pycache__/
+pdf/*.pdf
+pdf/*.png
+!public/overlays/*.mp4
+!public/sfx/*.wav
+# per-scene overlay tracks are baked from the segment lists by scripts/make_tracks.py
+public/overlays/s0*_dust.mp4
+public/overlays/s0*_leak.mp4

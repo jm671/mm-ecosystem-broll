@@ -1,0 +1,15 @@
+"""HL01 Front end. Cues follow T in src/HL1.tsx."""
+from sfx import *
+m = Mix(245, seed=21)
+place_pans(m, [(0, 16), (227, 243)])
+place_word(m, 'Your front end', 22, 12, 1.0)
+m.add(clip('Paper_Falling_Off_Desk_1', 0.58, 0.5), 44, -30, pan=-0.3)
+m.add(typed(m, 20), 46, -38, pan=-0.3)
+land(m, 83, 0.3, -28); m.add(typed(m, 14), 83, -37, pan=0.3)
+land(m, 120, -0.2, -27); m.add(typed(m, 18), 124, -37)
+m.add(curve_whoosh(m, 14, 10), 136, -24)
+m.add(clip('Paper_Falling_Off_Desk_1', 0.58, 0.5), 148, -30)
+m.add(scribble(m, 10), 182, -25)
+place_word(m, 'No editor', 190, 12, 1.1)
+place_focus(m, [60])
+m.write('sound/HL1_sound.wav'); print('ok')

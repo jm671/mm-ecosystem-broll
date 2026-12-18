@@ -1,0 +1,18 @@
+"""W03 Tweaks last. Cues follow T in src/W3.tsx."""
+from sfx import *
+m = Mix(270, seed=33)
+place_pans(m, [(0, 16), (252, 268)])
+land(m, 14, 0.0)
+for s in [26, 40, 54]: m.add(pencil_take(m, 10), s, -29, pan=m.u(-0.3, 0.3))
+m.add(typed(m, 14), 20, -37)
+m.add(curve_whoosh(m, 14, 10), 76, -24)
+m.add(paper_slide(m, 16, 1.2), 104, -24)
+land(m, 120, 0.0, -26)
+m.add(typed(m, 18), 118, -37)
+place_real_stamp(m, 190, 0.0)
+m.add(curve_whoosh(m, 14, 10), 196, -24)
+place_word(m, 'Tweaks last', 214, 12, 1.0)
+for s in [222, 230, 238]: land(m, s, m.u(-0.3, 0.3), -30)
+m.add(pencil(m, 6), 246, -28)
+place_focus(m, [150])
+m.write('sound/W3_sound.wav'); print('ok')

@@ -1,0 +1,18 @@
+"""HL02 Messenger. Cues follow T in src/HL2.tsx."""
+from sfx import *
+m = Mix(370, seed=22)
+place_pans(m, [(0, 16), (352, 368)])
+land(m, 14, 0.0)
+place_word(m, 'Running the show', 24, 14, 1.0)
+m.add(typed(m, 18), 40, -37)
+m.add(curve_whoosh(m, 14, 10), 82, -25)
+place_word(m, 'The messenger', 98, 12, 1.0)
+land(m, 100, 0.0, -29)
+land(m, 143, -0.4, -27); land(m, 180, 0.4, -27)
+m.add(pencil(m, 10), 150, -31, pan=-0.3); m.add(pencil(m, 10), 186, -31, pan=0.3)
+m.add(clip('Paper_Falling_Off_Desk_1', 0.58, 0.45), 216, -30)
+m.add(pencil_take(m, 16), 218, -29)
+for i, s in enumerate([259, 286, 313]): m.add(swish(m, 16), s, -28, pan=[-0.4, 0.4, 0][i])
+place_real_stamp(m, 331, 0.0)
+place_focus(m, [240])
+m.write('sound/HL2_sound.wav'); print('ok')
