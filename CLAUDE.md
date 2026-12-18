@@ -31,3 +31,8 @@ This cloud machine can't reach Magnific's upload or CDN hosts. Uploads and downl
 
 ## Render
 `scripts/render_eco.sh` (JM scenes) and `scripts/render_nath.sh` (Nathan scenes); overlay tracks: `scripts/make_tracks.py` per scene tag.
+
+## Round 2 (JM's notes, 18 Dec 2026)
+- All type must sit inside JM's text-safe guides (x 170-910, y 220-1700 on 1080x1920). `CONTENT_SCALE` in `src/kit.tsx` is now 0.64 (was 0.9). Every scene re-rendered as `_v2` (`scripts/render_v2.sh`).
+- Scenes must end exactly on an A-roll cut in the edit. In Resolve each scene is placed so both ends land on cuts, retimed with clip speed (about 92-108%) where needed.
+- Resolve: `_Claude v2` timelines (and `_Claude Titles v2`); v1 untouched.

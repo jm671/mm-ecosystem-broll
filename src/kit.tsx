@@ -17,6 +17,7 @@ import {
 import {clamp, FilmGrain, Filters, focusHunt, H, INK, keyed, rnd, STEP, W, wobble} from './shared';
 
 export const ACCENT = '#38C3DC';
+export const CONTENT_SCALE = 0.64; // keeps all type inside the social text-safe guides (x 170-910, y 220-1700)
 export const BRAND_RED = '#EE1D45';
 export const DAVE_RED = '#b3241c';
 export const PAPER_WHITE = '#f6f3eb';
@@ -72,7 +73,7 @@ export const Plate: React.FC<{depth: number; content?: boolean; maxBlur?: number
         filter: blur > 0.15 ? `blur(${blur.toFixed(2)}px)` : undefined,
       }}
     >
-      {content ? <div style={{position: 'absolute', inset: 0, transform: 'scale(0.9)', transformOrigin: '540px 960px'}}>{children}</div> : children}
+      {content ? <div style={{position: 'absolute', inset: 0, transform: `scale(${CONTENT_SCALE})`, transformOrigin: '540px 960px'}}>{children}</div> : children}
     </AbsoluteFill>
   );
 };
